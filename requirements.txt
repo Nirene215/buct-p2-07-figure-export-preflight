@@ -1,0 +1,6 @@
+matplotlib>=3.7
+numpy>=1.23
+Pillow>=9.2
+fonttools>=4.34
+pypdf>=3.9
+pypdfium2>=4.20
